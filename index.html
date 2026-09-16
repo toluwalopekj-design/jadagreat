@@ -487,51 +487,187 @@ nav{
 }
 
 /* ══════════════════════════════════════
-   SERVICES PAGE
+   INVESTMENT (SERVICES PAGE)
 ══════════════════════════════════════ */
-.svc-row{display:grid;grid-template-columns:1fr auto;align-items:center;padding:15px 20px;border-bottom:1px solid rgba(29,184,204,0.08);position:relative;transition:background .2s;}
-.svc-row::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:transparent;transition:background .2s;}
-.svc-row:hover::before{background:var(--teal);}
-.svc-row:hover{background:var(--teal-glow);}
-.svc-row.svc-cat{padding:9px 20px;border-bottom:none;background:rgba(29,184,204,0.06);margin-top:14px;}
-.svc-row.svc-cat:first-child{margin-top:0;}
-.svc-name{font-size:13px;color:var(--off-white);padding-left:10px;}
-.svc-cat-name{font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--teal);}
-.svc-price{font-family:'Space Mono',monospace;font-size:12px;color:var(--teal);text-align:right;white-space:nowrap;}
-.pkg{padding:30px 24px;position:relative;overflow:hidden;display:flex;flex-direction:column;}
-.pkg::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;}
-.pkg.bronze::before{background:linear-gradient(90deg,var(--bronze),transparent);}
-.pkg.silver::before{background:linear-gradient(90deg,var(--silver),transparent);}
-.pkg.gold::before{background:linear-gradient(90deg,var(--gold),#E8CC7A,transparent);}
-.pkg.featured{background:rgba(29,184,204,.07);border-color:rgba(29,184,204,.4);}
-.pkg-badge{display:inline-block;background:var(--teal);color:var(--black);font-family:'Orbitron',monospace;font-size:7px;font-weight:700;letter-spacing:.2em;padding:3px 8px;text-transform:uppercase;margin-bottom:10px;}
-.pkg-tier{font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.35em;text-transform:uppercase;margin-bottom:8px;}
-.pkg.bronze .pkg-tier{color:var(--bronze);}.pkg.silver .pkg-tier{color:var(--silver);}.pkg.gold .pkg-tier{color:var(--gold);}
-.pkg-price{font-family:'Space Mono',monospace;font-size:22px;color:var(--white);margin-bottom:6px;}
-.pkg-price sub{font-size:11px;color:var(--muted);}
-.pkg-turnaround{font-size:10px;color:var(--teal-dim);font-family:'Space Mono',monospace;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--teal-border);}
-.pkg-items{list-style:none;flex:1;margin-bottom:16px;}
-.pkg-tag{font-size:10px;color:var(--teal);font-style:italic;opacity:.85;}
-.retainer{padding:28px 24px;position:relative;overflow:hidden;}
-.retainer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--teal),transparent);}
-.ret-tier{font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;}
-.ret-price{font-family:'Space Mono',monospace;font-size:20px;color:var(--white);margin-bottom:4px;}
-.ret-period{font-size:10px;color:var(--muted);font-family:'Space Mono',monospace;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--teal-border);}
-.ret-best{font-size:10px;color:var(--teal);font-style:italic;opacity:.85;margin-top:12px;}
-.terms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;}
-.term-card{padding:22px 20px;}
-.term-label{font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;}
-.term-val{font-family:'Space Mono',monospace;font-size:15px;color:var(--white);margin-bottom:6px;}
-.term-note{font-size:11px;color:var(--muted);line-height:1.6;}
-.excl-row{display:flex;flex-wrap:wrap;gap:3px;}
-.excl-tag{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.08);padding:8px 14px;font-size:11px;color:var(--muted);display:flex;align-items:center;gap:8px;}
-.excl-tag::before{content:'✕';color:rgba(255,80,80,.5);font-family:'Space Mono',monospace;font-size:9px;}
-.h-card{padding:26px 22px;position:relative;overflow:hidden;}
-.h-card::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--teal),transparent);}
-.h-role{font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
-.h-rate{font-family:'Space Mono',monospace;font-size:22px;color:var(--white);}
-.h-rate span{color:var(--teal);font-size:14px;}
-.h-per{font-size:11px;color:var(--muted);margin-top:6px;}
+
+/* ── Section lede ── */
+.inv-head{
+  font-family:'Orbitron',monospace;font-weight:900;text-transform:uppercase;
+  font-size:clamp(26px,4.6vw,54px);line-height:1.06;letter-spacing:.01em;
+  color:var(--white);max-width:16ch;
+}
+.inv-lede{max-width:56ch;margin-top:32px;display:flex;flex-direction:column;gap:18px;}
+.inv-lede p{font-family:'DM Sans',sans-serif;font-weight:300;font-size:15px;line-height:1.9;color:var(--off-white);}
+.inv-lede p.inv-lede-note{font-size:13px;line-height:1.8;color:var(--muted);}
+
+/* ── Depth meter: strategic involvement, not price ── */
+.depth{display:flex;gap:3px;align-items:center;}
+.depth i{width:11px;height:2px;background:rgba(216,232,236,0.14);transition:background .3s;}
+.depth i.on{background:var(--teal);}
+.eng-head:hover .depth i{background:rgba(216,232,236,0.22);}
+.eng-head:hover .depth i.on,.eng.open .depth i.on{background:var(--teal);}
+.depth-note{
+  font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--teal-dim);margin-top:12px;line-height:1.7;
+}
+
+/* ── Engagement ledger ── */
+.eng-list{border-top:1px solid var(--teal-border);}
+.eng{border-bottom:1px solid var(--teal-border);transition:background .3s;}
+.eng.open{background:rgba(29,184,204,0.03);}
+.eng-head{
+  display:grid;grid-template-columns:136px 1fr auto 22px;gap:32px;align-items:start;
+  width:100%;padding:34px 6px;background:none;border:none;text-align:left;
+  color:inherit;font:inherit;cursor:pointer;transition:padding .3s;
+}
+.eng-head:hover{background:rgba(29,184,204,0.035);}
+.eng-head:focus-visible{outline:1px solid var(--teal);outline-offset:-2px;}
+.depth-wrap{display:block;}
+.eng-name{
+  display:block;
+  font-family:'Orbitron',monospace;font-weight:900;text-transform:uppercase;
+  font-size:clamp(15px,1.9vw,21px);letter-spacing:.03em;line-height:1.25;color:var(--white);
+}
+.eng.open .eng-name{color:var(--teal);}
+.eng-pos{display:block;font-size:13px;line-height:1.75;color:var(--muted);margin-top:10px;max-width:46ch;}
+.eng-price{text-align:right;white-space:nowrap;padding-top:2px;}
+.eng-from{
+  display:block;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--teal-dim);margin-bottom:6px;
+}
+.eng-fig{font-family:'Space Mono',monospace;font-size:clamp(15px,1.7vw,19px);color:var(--off-white);}
+.eng-cue{position:relative;width:14px;height:14px;margin-top:6px;justify-self:end;}
+.eng-cue::before,.eng-cue::after{
+  content:'';position:absolute;background:var(--teal);transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .3s;
+}
+.eng-cue::before{top:6px;left:0;width:14px;height:1px;}
+.eng-cue::after{left:6px;top:0;width:1px;height:14px;}
+.eng.open .eng-cue::after{transform:rotate(90deg);opacity:0;}
+.eng.open .eng-cue::before{transform:rotate(180deg);}
+
+/* Expanding panel */
+.eng-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1);}
+.eng.open .eng-panel{grid-template-rows:1fr;}
+.eng-panel-in{overflow:hidden;}
+.eng-body{
+  display:grid;grid-template-columns:136px 1fr 240px;gap:32px;
+  padding:4px 6px 44px;align-items:start;
+}
+.eng-main{grid-column:2;}
+.eng-spec{grid-column:3;}
+.eng-desc{font-size:14px;line-height:1.9;color:var(--off-white);font-weight:300;max-width:58ch;}
+.eng-sub{
+  font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--teal-dim);margin:28px 0 10px;
+}
+.eng-includes{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;}
+.eng-includes li{
+  font-size:13px;color:var(--muted);line-height:1.55;padding:9px 0;
+  border-bottom:1px solid rgba(216,232,236,0.06);display:flex;gap:12px;
+}
+.eng-includes li::before{content:'—';color:var(--teal-dim);font-family:'Space Mono',monospace;font-size:9px;margin-top:3px;}
+.eng-spec{border-left:1px solid var(--teal-border);padding-left:24px;}
+.eng-spec dt{
+  font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--teal-dim);margin-bottom:6px;
+}
+.eng-spec dd{font-size:13px;line-height:1.7;color:var(--off-white);margin-bottom:22px;}
+.eng-spec dd:last-of-type{margin-bottom:0;}
+.eng-cta{grid-column:2/4;margin-top:32px;}
+.eng-note{font-size:12px;color:var(--muted);font-style:italic;margin-top:18px;}
+
+/* ── Creative projects: editorial band, deliberately not a card ── */
+.proj{
+  display:grid;grid-template-columns:230px 1fr;gap:48px;align-items:start;
+  border-top:1px solid var(--teal-border);border-bottom:1px solid var(--teal-border);
+  padding:52px 6px;background:rgba(255,255,255,0.015);
+}
+.proj-label{
+  font-family:'Orbitron',monospace;font-size:11px;font-weight:700;letter-spacing:.3em;
+  text-transform:uppercase;color:var(--teal);line-height:1.9;
+}
+.proj-price{font-family:'Space Mono',monospace;font-size:17px;color:var(--off-white);margin-top:14px;}
+.proj-q{
+  font-family:'Orbitron',monospace;font-weight:900;text-transform:uppercase;
+  font-size:clamp(18px,2.6vw,28px);letter-spacing:.02em;color:var(--white);margin-bottom:20px;
+}
+.proj-copy{font-size:14px;line-height:1.9;color:var(--off-white);font-weight:300;max-width:62ch;}
+.proj-copy + .proj-copy{margin-top:14px;color:var(--muted);font-size:13px;}
+.proj-cta{margin-top:30px;}
+
+/* ── Partnerships ── */
+.prt{border:1px solid var(--teal-border);background:rgba(255,255,255,0.015);padding:32px 26px;display:flex;flex-direction:column;}
+.prt-tier{
+  font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.34em;
+  text-transform:uppercase;color:var(--teal);margin-bottom:16px;
+}
+.prt-fig{font-family:'Space Mono',monospace;font-size:24px;color:var(--white);}
+.prt-per{font-family:'Space Mono',monospace;font-size:11px;color:var(--muted);margin-left:4px;}
+.prt-cap{
+  font-size:13px;line-height:1.7;color:var(--off-white);margin-top:18px;padding-top:18px;
+  border-top:1px solid var(--teal-border);
+}
+.prt-list{list-style:none;margin-top:14px;}
+.prt-list li{
+  font-size:12.5px;color:var(--muted);line-height:1.55;padding:8px 0;display:flex;gap:12px;
+}
+.prt-list li::before{content:'—';color:var(--teal-dim);font-family:'Space Mono',monospace;font-size:9px;margin-top:2px;}
+
+/* ── A few things to know ── */
+.fact-list{border-top:1px solid var(--teal-border);}
+.fact{border-bottom:1px solid var(--teal-border);}
+.fact-head{
+  display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;
+  padding:22px 6px;background:none;border:none;color:inherit;font:inherit;cursor:pointer;text-align:left;
+  font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.26em;
+  text-transform:uppercase;transition:color .25s;
+}
+.fact-head:hover,.fact.open .fact-head{color:var(--teal);}
+.fact-head:focus-visible{outline:1px solid var(--teal);outline-offset:-2px;}
+.fact-head .eng-cue{margin-top:0;flex:0 0 14px;}
+.fact.open .eng-cue::after{transform:rotate(90deg);opacity:0;}
+.fact.open .eng-cue::before{transform:rotate(180deg);}
+.fact-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.2,1);}
+.fact.open .fact-panel{grid-template-rows:1fr;}
+.fact-panel-in{overflow:hidden;}
+.fact-body{font-size:13.5px;line-height:1.9;color:var(--muted);padding:0 6px 26px;max-width:66ch;}
+
+/* ── Closing ── */
+.inv-close{padding-top:8px;}
+.inv-close .divider{margin:0 0 30px;}
+.inv-close-h{
+  font-family:'Orbitron',monospace;font-weight:900;text-transform:uppercase;
+  font-size:clamp(22px,3.6vw,42px);line-height:1.18;letter-spacing:.01em;color:var(--white);max-width:20ch;
+}
+.inv-close-h em{display:block;font-style:normal;margin-top:.3em;color:var(--off-white);}
+.inv-close p{font-size:15px;line-height:1.9;color:var(--muted);max-width:52ch;margin:26px 0 36px;font-weight:300;}
+
+/* ── Responsive ── */
+@media (max-width:900px){
+  .eng-body{grid-template-columns:1fr;gap:0;padding:0 6px 36px;}
+  .eng-main,.eng-spec,.eng-cta{grid-column:1;}
+  .eng-spec{border-left:none;border-top:1px solid var(--teal-border);padding-left:0;padding-top:24px;margin-top:28px;}
+  .eng-cta{grid-column:1;}
+  .proj{grid-template-columns:1fr;gap:28px;}
+}
+@media (max-width:768px){
+  .eng-head{grid-template-columns:1fr 20px;gap:16px 18px;padding:26px 4px;}
+  .eng-head .depth-wrap{grid-column:1/-1;grid-row:1;display:flex;align-items:center;gap:14px;}
+  .depth-note{margin-top:0;}
+  .eng-title{grid-column:1;grid-row:2;}
+  .eng-cue{grid-column:2;grid-row:2;margin-top:4px;}
+  .eng-price{grid-column:1/-1;grid-row:3;text-align:left;display:flex;align-items:baseline;gap:10px;padding-top:0;}
+  .eng-from{margin-bottom:0;}
+  .eng-pos{max-width:none;}
+  .eng-includes{grid-template-columns:1fr;gap:0;}
+  .eng-cta .btn-outline{width:100%;text-align:center;}
+  .proj{padding:40px 4px;}
+  .fact-head{padding:20px 4px;font-size:9.5px;letter-spacing:.2em;}
+  .inv-close{padding-top:56px;}
+}
+@media (prefers-reduced-motion:reduce){
+  .eng-panel,.fact-panel,.eng-cue::before,.eng-cue::after{transition:none;}
+}
 
 /* ══════════════════════════════════════
    ABOUT PAGE
@@ -943,186 +1079,317 @@ nav{
 </div>
 
 <!-- ══════════════════════════════════════
-     SERVICES
+     SERVICES / INVESTMENT
 ══════════════════════════════════════ -->
 <div id="page-services" class="page-view">
 <div class="container">
 
-  <div class="ed-num">What We Do</div>
-  <div class="ed-mega" style="font-size:clamp(32px,6vw,68px);margin-bottom:40px;">What problem<br>are we actually <span>solving?</span></div>
-
-  <div class="teal-box" style="margin-bottom:64px;">
-    <div class="body-text">JADA GREAT works at the <em>premium end</em> of the creative market. We don't begin with deliverables. We begin with diagnosis — understanding where your business is, where it's trying to go, and where the communication gap exists. <strong style="color:var(--off-white);">Minimum engagement: $100.</strong></div>
+  <div class="ed-num">Investment</div>
+  <h1 class="inv-head">Creative work should solve something.</h1>
+  <div class="inv-lede">
+    <p>At JADA GREAT, we don't price creativity by the file. We look at what you're building, where the gap is, and what the work needs to achieve. Then we build the right engagement around it.</p>
+    <p class="inv-lede-note">Our starting investments are below. Final pricing is determined by scope, complexity, and the level of strategic involvement required.</p>
   </div>
 
+  <!-- ── ENGAGEMENTS ── -->
+  <div class="section" style="margin-top:80px;">
+    <div class="sec-label">Engagements</div>
+
+    <div class="eng-list">
+
+      <!-- 01 STRATEGIC CLARITY -->
+      <div class="eng" id="eng-1">
+        <button class="eng-head" aria-expanded="false" aria-controls="eng-1-panel" onclick="toggleEng(this)">
+          <span class="depth-wrap">
+            <span class="depth" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
+            <span class="depth-note">Understand the gap</span>
+          </span>
+          <span class="eng-title">
+            <span class="eng-name">Strategic Clarity</span>
+            <span class="eng-pos">For businesses that need perspective before they need production.</span>
+          </span>
+          <span class="eng-price"><span class="eng-from">From</span><span class="eng-fig">$150</span></span>
+          <span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="eng-panel" id="eng-1-panel" role="region" aria-label="Strategic Clarity details">
+          <div class="eng-panel-in">
+            <div class="eng-body">
+              <div class="eng-main">
+                <p class="eng-desc">A focused review of your brand, communication, and creative direction to identify what is working, what isn't, and where the opportunity lies.</p>
+                <div class="eng-sub">Includes</div>
+                <ul class="eng-includes">
+                  <li>Strategy session</li>
+                  <li>Brand and communication review</li>
+                  <li>Key clarity gaps</li>
+                  <li>Positioning observations</li>
+                  <li>Creative direction</li>
+                  <li>Written recommendations</li>
+                  <li>Follow-up session</li>
+                </ul>
+              </div>
+              <dl class="eng-spec">
+                <dt>Timeline</dt>
+                <dd>5–7 business days</dd>
+                <dt>Best for</dt>
+                <dd>Businesses preparing for a rebrand, repositioning, launch, or larger creative engagement.</dd>
+              </dl>
+              <div class="eng-cta">
+                <button class="btn-outline" onclick="showPage('contact')">Start a Strategic Conversation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 BRAND FOUNDATION -->
+      <div class="eng" id="eng-2">
+        <button class="eng-head" aria-expanded="false" aria-controls="eng-2-panel" onclick="toggleEng(this)">
+          <span class="depth-wrap">
+            <span class="depth" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></span>
+            <span class="depth-note">Establish the foundation</span>
+          </span>
+          <span class="eng-title">
+            <span class="eng-name">Brand Foundation</span>
+            <span class="eng-pos">For businesses that need a clear, coherent identity they can build on.</span>
+          </span>
+          <span class="eng-price"><span class="eng-from">From</span><span class="eng-fig">$750</span></span>
+          <span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="eng-panel" id="eng-2-panel" role="region" aria-label="Brand Foundation details">
+          <div class="eng-panel-in">
+            <div class="eng-body">
+              <div class="eng-main">
+                <p class="eng-desc">We develop the essential visual system and direction your brand needs to communicate with greater clarity and consistency.</p>
+                <div class="eng-sub">Includes</div>
+                <ul class="eng-includes">
+                  <li>Brand discovery</li>
+                  <li>Positioning direction</li>
+                  <li>Creative direction</li>
+                  <li>Logo system</li>
+                  <li>Colour system</li>
+                  <li>Typography</li>
+                  <li>Supporting visual elements</li>
+                  <li>Mini brand guide</li>
+                  <li>Up to 3 essential brand applications</li>
+                </ul>
+              </div>
+              <dl class="eng-spec">
+                <dt>Timeline</dt>
+                <dd>2–4 weeks</dd>
+                <dt>Revisions</dt>
+                <dd>2 structured rounds</dd>
+              </dl>
+              <div class="eng-cta">
+                <button class="btn-outline" onclick="showPage('contact')">Start a Strategic Conversation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 BRAND SYSTEM -->
+      <div class="eng" id="eng-3">
+        <button class="eng-head" aria-expanded="false" aria-controls="eng-3-panel" onclick="toggleEng(this)">
+          <span class="depth-wrap">
+            <span class="depth" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
+            <span class="depth-note">Build the system</span>
+          </span>
+          <span class="eng-title">
+            <span class="eng-name">Brand System</span>
+            <span class="eng-pos">For businesses ready to build a brand system, not simply a logo.</span>
+          </span>
+          <span class="eng-price"><span class="eng-from">From</span><span class="eng-fig">$1,500</span></span>
+          <span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="eng-panel" id="eng-3-panel" role="region" aria-label="Brand System details">
+          <div class="eng-panel-in">
+            <div class="eng-body">
+              <div class="eng-main">
+                <p class="eng-desc">We combine strategic thinking, creative direction, and visual identity to create a brand that can communicate consistently across its most important touchpoints.</p>
+                <div class="eng-sub">Includes</div>
+                <ul class="eng-includes">
+                  <li>Brand audit</li>
+                  <li>Discovery</li>
+                  <li>Positioning direction</li>
+                  <li>Brand personality</li>
+                  <li>Messaging direction</li>
+                  <li>Creative strategy</li>
+                  <li>Complete visual identity</li>
+                  <li>Up to 6 priority applications</li>
+                  <li>Comprehensive brand guidelines</li>
+                </ul>
+              </div>
+              <dl class="eng-spec">
+                <dt>Timeline</dt>
+                <dd>4–6 weeks</dd>
+                <dt>Revisions</dt>
+                <dd>2 structured rounds per major phase</dd>
+              </dl>
+              <div class="eng-cta">
+                <button class="btn-outline" onclick="showPage('contact')">Start a Strategic Conversation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04 BRAND TRANSFORMATION -->
+      <div class="eng" id="eng-4">
+        <button class="eng-head" aria-expanded="false" aria-controls="eng-4-panel" onclick="toggleEng(this)">
+          <span class="depth-wrap">
+            <span class="depth" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>
+            <span class="depth-note">Shape the next chapter</span>
+          </span>
+          <span class="eng-title">
+            <span class="eng-name">Brand Transformation</span>
+            <span class="eng-pos">For businesses whose next chapter requires more than a visual refresh.</span>
+          </span>
+          <span class="eng-price"><span class="eng-from">From</span><span class="eng-fig">$2,500</span></span>
+          <span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="eng-panel" id="eng-4-panel" role="region" aria-label="Brand Transformation details">
+          <div class="eng-panel-in">
+            <div class="eng-body">
+              <div class="eng-main">
+                <p class="eng-desc">Whether you're repositioning, launching, rebranding, or entering a new stage of growth, we develop the strategic and creative foundation needed to move forward with clarity.</p>
+                <div class="eng-sub">Includes</div>
+                <ul class="eng-includes">
+                  <li>Strategic discovery</li>
+                  <li>Brand audit</li>
+                  <li>Market and audience considerations</li>
+                  <li>Positioning</li>
+                  <li>Brand narrative</li>
+                  <li>Messaging direction</li>
+                  <li>Creative strategy</li>
+                  <li>Complete visual identity</li>
+                  <li>Up to 10 priority applications</li>
+                  <li>Comprehensive brand guidelines</li>
+                  <li>Launch and rollout direction</li>
+                </ul>
+                <p class="eng-note">For larger engagements, we build a custom scope.</p>
+              </div>
+              <dl class="eng-spec">
+                <dt>Timeline</dt>
+                <dd>6–10 weeks</dd>
+                <dt>Revisions</dt>
+                <dd>2 structured rounds per major phase</dd>
+              </dl>
+              <div class="eng-cta">
+                <button class="btn-outline" onclick="showPage('contact')">Start a Strategic Conversation</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── CREATIVE PROJECTS ── -->
   <div class="section">
-    <div class="sec-label">01 — What's Your Gap?</div>
-    <div class="body-text" style="margin-bottom:32px;">Before we prescribe a solution, we diagnose the problem. Which of these describes your situation?</div>
-    <div class="two-col" style="gap:3px;">
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;">Identity Gap</div>
-        <div class="body-muted" style="margin-bottom:12px;">Your business has grown, but its visual identity hasn't kept up. You look smaller or less sophisticated than you actually are.</div>
-        <div style="font-size:11px;color:var(--teal);">→ Brand Identity, Visual System, Logo Redesign</div>
+    <div class="proj">
+      <div>
+        <div class="proj-label">Creative<br>Projects</div>
+        <div class="proj-price">From $150</div>
       </div>
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;">Clarity Gap</div>
-        <div class="body-muted" style="margin-bottom:12px;">You have real value, but people don't understand it quickly. Your message gets lost before it lands.</div>
-        <div style="font-size:11px;color:var(--teal);">→ Brand Messaging, Visual Communication, Content Strategy</div>
-      </div>
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;">Consistency Gap</div>
-        <div class="body-muted" style="margin-bottom:12px;">Your brand shows up everywhere, but it feels like different brands. No system holds it together.</div>
-        <div style="font-size:11px;color:var(--teal);">→ Brand Systems, Style Guides, Creative Direction</div>
-      </div>
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;">Repositioning Gap</div>
-        <div class="body-muted" style="margin-bottom:12px;">You're entering a new market, audience, or stage — but your brand is still speaking to who you used to be.</div>
-        <div style="font-size:11px;color:var(--teal);">→ Repositioning, Identity Evolution, Market Entry Strategy</div>
+      <div>
+        <div class="proj-q">Need something specific?</div>
+        <p class="proj-copy">We also work on focused creative projects including campaigns, art direction, marketing collateral, digital experiences, packaging, illustration, presentation design, and other brand applications.</p>
+        <p class="proj-copy">Every project is scoped around the brief. No unnecessary packages. No arbitrary deliverables. Just the work required to solve the problem well.</p>
+        <div class="proj-cta">
+          <button class="btn-outline" onclick="showPage('contact')">Discuss Your Project</button>
+        </div>
       </div>
     </div>
-    <div class="notice" style="margin-top:24px;">
-      <strong>Not sure which gap you have?</strong> That's exactly why we start with a conversation. Most businesses have more than one. We'll help you identify the right starting point.
+  </div>
+
+  <!-- ── ONGOING CREATIVE PARTNERSHIPS ── -->
+  <div class="section">
+    <div class="sec-label">Ongoing Creative Partnerships</div>
+    <div style="margin-bottom:40px;">
+      <div class="proj-q" style="margin-bottom:18px;max-width:26ch;">Some businesses need a creative partner, not a one-off project.</div>
+      <p class="proj-copy">Our monthly partnerships provide ongoing creative support, strategic direction, and brand stewardship without the limitations of unlimited-request models.</p>
     </div>
-  </div>
 
-  <div class="section">
-    <div class="sec-label">02 — The Interventions</div>
-    <div class="body-text" style="max-width:680px;margin-bottom:32px;">Once the gap is clear, we choose the right intervention. These are the four ways we typically close it — the strategic categories come first; what's delivered depends on the diagnosis.</div>
-    <div class="four-col">
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Space Mono',monospace;font-size:10px;color:var(--teal-dim);margin-bottom:14px;">01</div>
-        <div style="font-family:'Orbitron',monospace;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;">Brand Systems</div>
-        <div class="body-muted">For businesses whose identity no longer reflects the level they've reached. Logo, visual identity, style guides.</div>
-        <div style="font-size:11px;color:var(--teal-dim);margin-top:12px;">Starting from $150</div>
-      </div>
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Space Mono',monospace;font-size:10px;color:var(--teal-dim);margin-bottom:14px;">02</div>
-        <div style="font-family:'Orbitron',monospace;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;">Creative Direction</div>
-        <div class="body-muted">For businesses that need stronger visual thinking, consistency, and ongoing creative leadership. Consultancy, retainers.</div>
-        <div style="font-size:11px;color:var(--teal-dim);margin-top:12px;">Retainer partnership, from $225/mo</div>
-      </div>
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Space Mono',monospace;font-size:10px;color:var(--teal-dim);margin-bottom:14px;">03</div>
-        <div style="font-family:'Orbitron',monospace;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;">Communication Systems</div>
-        <div class="body-muted">For businesses that need to communicate their value more clearly and consistently. Websites, digital assets, social systems.</div>
-        <div style="font-size:11px;color:var(--teal-dim);margin-top:12px;">Starting from $750</div>
-      </div>
-      <div class="card-dark card" style="padding:28px 24px;">
-        <div style="font-family:'Space Mono',monospace;font-size:10px;color:var(--teal-dim);margin-bottom:14px;">04</div>
-        <div style="font-family:'Orbitron',monospace;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;">Campaigns & Creative</div>
-        <div class="body-muted">For launches, campaigns, and specific communication challenges. Illustration, packaging, campaign creative.</div>
-        <div style="font-size:11px;color:var(--teal-dim);margin-top:12px;">Starting from $150</div>
-      </div>
-    </div>
-    <div class="body-muted" style="margin-top:24px;">These are indicative starting points, not fixed prices. Most engagements are scoped individually once we understand where the gap is — the reference pricing below covers common anchor points within each category.</div>
-  </div>
-
-  <div class="section">
-    <div class="sec-label">03 — Reference Pricing</div>
-    <div class="svc-row svc-cat"><div class="svc-cat-name">Brand Systems</div></div>
-    <div class="svc-row"><div class="svc-name">Full Brand Identity (Logo, Palette, Typography, Guidelines)</div><div class="svc-price">$425–$850</div></div>
-    <div class="svc-row"><div class="svc-name">Brand Audit & Strategy Session</div><div class="svc-price">$100–$150</div></div>
-    <div class="svc-row svc-cat"><div class="svc-cat-name">Communication Systems</div></div>
-    <div class="svc-row"><div class="svc-name">Website Design (5–10 pages, responsive, branded)</div><div class="svc-price">$750–$1,500</div></div>
-    <div class="svc-row"><div class="svc-name">Web Development (custom functionality, integration)</div><div class="svc-price">$1,500–$3,500</div></div>
-    <div class="svc-row svc-cat"><div class="svc-cat-name">Campaigns & Creative</div></div>
-    <div class="svc-row"><div class="svc-name">Illustration & Packaging (scoped per project)</div><div class="svc-price">From $150</div></div>
-    <div class="body-muted" style="margin-top:20px;">Smaller individual assets — social graphics, print collateral, revisions — are scoped as part of a package or retainer rather than sold as one-off tasks.</div>
-  </div>
-
-  <div class="section">
-    <div class="sec-label">04 — Engagement Levels</div>
-    <div class="body-text" style="max-width:680px;margin-bottom:24px;">Some engagements are focused. Most aren't. These are reference starting points — the right level of engagement is defined after we understand where the gap is.</div>
     <div class="three-col">
-      <div class="card-dark card pkg bronze">
-        <div class="pkg-tier">The Foundation</div>
-        <div class="pkg-price">From $200</div>
-        <div class="pkg-turnaround">⟶ 5–7 business days</div>
-        <ul class="pkg-items"><li class="list-item">Logo Design (1 concept, 2 revisions)</li><li class="list-item">Social Media Kit (Profile, Cover, 2 templates)</li><li class="list-item">2-Page Flyer Design</li><li class="list-item">All source files included</li></ul>
-        <div class="pkg-tag">Entry point for early-stage brands</div>
+      <div class="prt">
+        <div class="prt-tier">Foundation</div>
+        <div><span class="prt-fig">$350</span><span class="prt-per">/month</span></div>
+        <div class="prt-cap">Up to 8 standard creative deliverables each month.</div>
+        <ul class="prt-list">
+          <li>Monthly strategy session</li>
+        </ul>
       </div>
-      <div class="card-dark card pkg silver featured">
-        <div class="pkg-badge">Most Common</div>
-        <div class="pkg-tier">The Growth</div>
-        <div class="pkg-price">From $550</div>
-        <div class="pkg-turnaround">⟶ 10–14 business days</div>
-        <ul class="pkg-items"><li class="list-item">Full Visual Identity System</li><li class="list-item">Logo (2 concepts, 3 revisions)</li><li class="list-item">2D Illustrations (3 custom)</li><li class="list-item">Packaging Design (1 concept)</li><li class="list-item">Design Consultancy (1-hr)</li><li class="list-item">Brand Style Guide</li></ul>
-        <div class="pkg-tag">Comprehensive brand development</div>
+      <div class="prt">
+        <div class="prt-tier">Growth</div>
+        <div><span class="prt-fig">$700</span><span class="prt-per">/month</span></div>
+        <div class="prt-cap">Up to 16 standard creative deliverables each month.</div>
+        <ul class="prt-list">
+          <li>Two strategy sessions</li>
+          <li>Campaign support</li>
+        </ul>
       </div>
-      <div class="card-dark card pkg gold">
-        <div class="pkg-tier">The Scale</div>
-        <div class="pkg-price">Custom Quote<sub> — from $1,200</sub></div>
-        <div class="pkg-turnaround">⟶ Timeline defined post-discovery</div>
-        <ul class="pkg-items"><li class="list-item">Full Visual Identity System</li><li class="list-item">3 Logo Concepts, unlimited revisions</li><li class="list-item">Social Media Kit (10 templates)</li><li class="list-item">2D Illustrations (5 custom)</li><li class="list-item">Packaging Design (2 concepts)</li><li class="list-item">Design Consultancy (3-hr)</li><li class="list-item">Full Brand Standards Document</li><li class="list-item">Priority support throughout</li></ul>
-        <div class="pkg-tag"><em>Most strategic engagements land here — scoped after discovery.</em></div>
+      <div class="prt">
+        <div class="prt-tier">Partner</div>
+        <div><span class="prt-fig">$1,250</span><span class="prt-per">/month</span></div>
+        <div class="prt-cap">Up to 24 standard creative deliverables each month.</div>
+        <ul class="prt-list">
+          <li>Monthly strategic review</li>
+          <li>Campaign and art direction</li>
+          <li>Brand stewardship</li>
+        </ul>
       </div>
     </div>
-  </div>
-  
-  <div class="section">
-    <div class="sec-label">05 — Creative Direction (Retainers)</div>
-    <div class="notice retainers-notice" style="margin-bottom:24px;"><strong>Retainers</strong> give you a dedicated creative partner every month at a predictable cost. Minimum commitment: 3 months.</div>
-    <div class="three-col">
-      <div class="card-dark card retainer ret-card">
-        <div class="ret-tier">Starter</div>
-        <div class="ret-price">$225</div>
-        <div class="ret-period">per month · 3-month minimum</div>
-        <ul style="list-style:none;"><li class="list-item">8 social media graphics/month</li><li class="list-item">1 flyer or print asset</li><li class="list-item">1 revision round per asset</li><li class="list-item">5-day turnaround per asset</li><li class="list-item">WhatsApp support</li></ul>
-        <div class="ret-best">Best for: Active social media brands</div>
-      </div>
-      <div class="card-dark card retainer ret-card" style="background:rgba(29,184,204,.05);border-color:rgba(29,184,204,.35);">
-        <div class="pkg-badge" style="margin-bottom:10px;">Best Value</div>
-        <div class="ret-tier">Growth</div>
-        <div class="ret-price">$475</div>
-        <div class="ret-period">per month · 3-month minimum</div>
-        <ul style="list-style:none;"><li class="list-item">16 social media graphics/month</li><li class="list-item">2 flyers or print assets</li><li class="list-item">1 brand asset/month</li><li class="list-item">2 revision rounds per asset</li><li class="list-item">3-day turnaround</li><li class="list-item">Monthly 30-min strategy call</li></ul>
-        <div class="ret-best">Best for: Growing brands &amp; startups</div>
-      </div>
-      <div class="card-dark card retainer ret-card">
-        <div class="ret-tier">Partner</div>
-        <div class="ret-price">$950</div>
-        <div class="ret-period">per month · 3-month minimum</div>
-        <ul style="list-style:none;"><li class="list-item">Unlimited design requests</li><li class="list-item">Unlimited revisions</li><li class="list-item">48-hr turnaround</li><li class="list-item">Monthly 1-hr strategy session</li><li class="list-item">Dedicated point of contact</li><li class="list-item">Quarterly brand review</li></ul>
-        <div class="ret-best">Best for: Enterprises &amp; scaling companies</div>
-      </div>
+
+    <div class="notice" style="margin-top:24px;">Partner engagements have a minimum three-month commitment.</div>
+    <div style="margin-top:28px;">
+      <button class="btn-outline" onclick="showPage('contact')">Start a Strategic Conversation</button>
     </div>
   </div>
 
+  <!-- ── A FEW THINGS TO KNOW ── -->
   <div class="section">
-    <div class="sec-label">06 — Retainer Add-ons</div>
-    <div class="notice" style="margin-bottom:24px;"><strong>Add-ons</strong> can be appended to any retainer tier for additional capacity and specialized services.</div>
-    <div class="svc-row svc-cat"><div class="svc-cat-name">Web Design & Development</div></div>
-    <div class="svc-row"><div class="svc-name">Website Design included (responsive, branded)</div><div class="svc-price">+$500/month</div></div>
-    <div class="svc-row"><div class="svc-name">Web Development support (maintenance, updates, feature builds)</div><div class="svc-price">+$800/month</div></div>
-    <div class="svc-row"><div class="svc-name">Both (Design + Development package)</div><div class="svc-price">+$1,200/month</div></div>
-  </div>
-
-  <div class="section">
-    <div class="sec-label">07 — Payment Terms</div>
-    <div class="terms-grid">
-      <div class="card-dark card term-card"><div class="term-label">Deposit</div><div class="term-val">50% Upfront</div><div class="term-note">Required before work begins. Non-refundable once design work has started.</div></div>
-      <div class="card-dark card term-card"><div class="term-label">Balance</div><div class="term-val">50% on Delivery</div><div class="term-note">Final files released only after full payment is confirmed.</div></div>
-      <div class="card-dark card term-card"><div class="term-label">Retainer Billing</div><div class="term-val">100% Monthly</div><div class="term-note">Full monthly fee due on the 1st of each month.</div></div>
-      <div class="card-dark card term-card"><div class="term-label">Rush Fee</div><div class="term-val">+25% – +75%</div><div class="term-note">Applied for requests requiring delivery under 48 hours.</div></div>
-      <div class="card-dark card term-card"><div class="term-label">Extra Revisions</div><div class="term-val">$20–$40</div><div class="term-note">Per round, beyond the agreed revision count.</div></div>
-      <div class="card-dark card term-card"><div class="term-label">Minimum Engagement</div><div class="term-val">$100</div><div class="term-note">JADA GREAT does not accept projects below this threshold.</div></div>
+    <div class="sec-label">A Few Things to Know</div>
+    <div class="fact-list">
+      <div class="fact">
+        <button class="fact-head" aria-expanded="false" aria-controls="fact-1" onclick="toggleFact(this)">
+          <span>Revisions</span><span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="fact-panel" id="fact-1"><div class="fact-panel-in"><div class="fact-body">Our projects include structured revision rounds. Feedback should be consolidated and submitted within the agreed review period.</div></div></div>
+      </div>
+      <div class="fact">
+        <button class="fact-head" aria-expanded="false" aria-controls="fact-2" onclick="toggleFact(this)">
+          <span>Scope</span><span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="fact-panel" id="fact-2"><div class="fact-panel-in"><div class="fact-body">A change to the agreed direction, audience, strategy, or deliverables may require a revised quote.</div></div></div>
+      </div>
+      <div class="fact">
+        <button class="fact-head" aria-expanded="false" aria-controls="fact-3" onclick="toggleFact(this)">
+          <span>Rush Projects</span><span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="fact-panel" id="fact-3"><div class="fact-panel-in"><div class="fact-body">Priority scheduling is available when capacity allows. Rush fees range from 25% to 75% depending on the required turnaround.</div></div></div>
+      </div>
+      <div class="fact">
+        <button class="fact-head" aria-expanded="false" aria-controls="fact-4" onclick="toggleFact(this)">
+          <span>Payment</span><span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="fact-panel" id="fact-4"><div class="fact-panel-in"><div class="fact-body">Projects begin after the agreed initial payment. Retainers are paid monthly in advance.</div></div></div>
+      </div>
+      <div class="fact">
+        <button class="fact-head" aria-expanded="false" aria-controls="fact-5" onclick="toggleFact(this)">
+          <span>Custom Engagements</span><span class="eng-cue" aria-hidden="true"></span>
+        </button>
+        <div class="fact-panel" id="fact-5"><div class="fact-panel-in"><div class="fact-body">Not every business fits a package. If your challenge requires something different, we'll build the scope around the actual problem.</div></div></div>
+      </div>
     </div>
   </div>
 
-  <div class="section">
-    <div class="sec-label">08 — Not Included</div>
-    <div class="excl-row">
-      <div class="excl-tag">Stock photography / imagery licences</div>
-      <div class="excl-tag">Printing or production costs</div>
-      <div class="excl-tag">Font licence fees (if premium)</div>
-      <div class="excl-tag">Third-party platform fees</div>
-      <div class="excl-tag">Domain or hosting costs</div>
-      <div class="excl-tag">Content writing or copyediting</div>
-    </div>
-  </div>
-
-  <div style="text-align:center;padding-top:16px;">
-    <button class="btn" onclick="showPage('contact')">Start a Conversation</button>
+  <!-- ── CLOSING ── -->
+  <div class="inv-close">
+    <div class="divider"></div>
+    <div class="inv-close-h">The right place to start isn't always a project.<em>Sometimes, it's a conversation.</em></div>
+    <p>Tell us what you're building, what has changed, or where things feel unclear. We'll help determine what the work actually needs.</p>
+    <button class="btn" onclick="showPage('contact')">Start a Strategic Conversation</button>
   </div>
 
 </div>
@@ -1365,12 +1632,11 @@ nav{
       <div class="field">
         <label>Estimated Budget *</label>
         <div class="check-group">
-          <div class="check-item"><input type="radio" id="b1" name="budget" value="Under $100" required><label for="b1">Under $100</label></div>
-          <div class="check-item"><input type="radio" id="b2" name="budget" value="$100–$300"><label for="b2">$100–$300</label></div>
-          <div class="check-item"><input type="radio" id="b3" name="budget" value="$300–$750"><label for="b3">$300–$750</label></div>
-          <div class="check-item"><input type="radio" id="b4" name="budget" value="$750–$1,500"><label for="b4">$750–$1,500</label></div>
-          <div class="check-item"><input type="radio" id="b5" name="budget" value="Above $1,500"><label for="b5">Above $1,500</label></div>
-          <div class="check-item"><input type="radio" id="b6" name="budget" value="Open to discussion"><label for="b6">Open to discussion</label></div>
+          <div class="check-item"><input type="radio" id="b1" name="budget" value="$150–$750" required><label for="b1">$150–$750</label></div>
+          <div class="check-item"><input type="radio" id="b2" name="budget" value="$750–$1,500"><label for="b2">$750–$1,500</label></div>
+          <div class="check-item"><input type="radio" id="b3" name="budget" value="$1,500–$2,500"><label for="b3">$1,500–$2,500</label></div>
+          <div class="check-item"><input type="radio" id="b4" name="budget" value="Above $2,500"><label for="b4">Above $2,500</label></div>
+          <div class="check-item"><input type="radio" id="b5" name="budget" value="Open to discussion"><label for="b5">Open to discussion</label></div>
         </div>
       </div>
       <div class="field">
@@ -1513,7 +1779,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (logo) logo.setAttribute('alt', 'JADA GREAT logo');
 
   // Restrained scroll-reveal for cards
-  const cardsToAnimate = document.querySelectorAll('.card, .pkg, .retainer, .portfolio-card, .svc-p-card');
+  const cardsToAnimate = document.querySelectorAll('.card, .portfolio-card, .svc-p-card');
   cardsToAnimate.forEach(card => card.classList.add('auto-animate'));
 
   const observer = new IntersectionObserver((entries, obs) => {
@@ -1527,6 +1793,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
   cardsToAnimate.forEach(el => observer.observe(el));
 });
+
+// ── INVESTMENT ACCORDIONS ──
+function toggleEng(btn){
+  const eng = btn.closest('.eng');
+  const open = !eng.classList.contains('open');
+  document.querySelectorAll('.eng.open').forEach(e => {
+    if (e !== eng) {
+      e.classList.remove('open');
+      e.querySelector('.eng-head').setAttribute('aria-expanded','false');
+    }
+  });
+  eng.classList.toggle('open', open);
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+
+function toggleFact(btn){
+  const fact = btn.closest('.fact');
+  const open = !fact.classList.contains('open');
+  fact.classList.toggle('open', open);
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+
 </script>
 </body>
 </html>
