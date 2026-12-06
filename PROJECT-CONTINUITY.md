@@ -113,3 +113,13 @@ The branch already contains substantial website work. Do not assume it is an emp
 - Repository root has a `CNAME` for `jadagreat.com` but no `.github/workflows` directory was found. A separate feature-branch preview URL/deployment has not been verified. The custom domain must not be assumed to serve the feature branch; do not change hosting settings or merge to `main` without Joshua's approval.
 - Current feature branch comparison: 23 commits ahead of `main`, 0 behind. No merge performed.
 - Exact next action: obtain a working browser/preview route for the feature branch (or use a local checkout/browser with network access), then inspect all nine sections at desktop and mobile sizes, verify media loads and video playback, check navigation/keyboard focus and console/network errors. Fix any issues, update this file with test evidence, then present the branch for Joshua's review. Keep `main` untouched until explicit approval.
+
+
+### GitHub Pages preview investigation — 6 December 2026
+
+- Joshua confirmed the live site is hosted on GitHub Pages.
+- Rechecked the feature branch root: it contains `CNAME` (`jadagreat.com`) and no `.github/workflows` directory. The attempted `/.github` directory listing returned 404, confirming there is no existing Actions workflow folder on this branch.
+- GitHub's documented branch publishing source publishes one selected branch/folder to the repository's Pages site. Switching this repository's Pages source to `feature/thoughtform-case-study` risks replacing the live `jadagreat.com` deployment. Do not change the Pages source or remove/alter the CNAME to create a preview.
+- A safe GitHub Pages preview therefore needs a separate Pages site/repository (or an explicitly configured separate preview deployment). The current GitHub connection exposes no repository-creation action, and the Pages settings endpoint is not available through this connection. No hosting settings have been changed and no preview has been deployed.
+- Latest comparison: `feature/thoughtform-case-study` is 25 commits ahead of `main`, 0 behind. No merge performed.
+- Exact next action: establish a separate preview repository/site under Joshua's GitHub account, with Pages enabled and no `jadagreat.com` CNAME; then configure a safe branch-to-preview deployment workflow and run real desktop/mobile browser QA. Until that preview route exists, browser-rendered QA remains blocked. Keep `main` and the production Pages configuration untouched.
