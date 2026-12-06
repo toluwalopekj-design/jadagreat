@@ -61,23 +61,27 @@ The branch already contains substantial website work. Do not assume it is an emp
 
 ## Current checkpoint
 
-- Current stage: THOUGHTFORM case-study implementation.
-- Verified active branch: `feature/thoughtform-case-study`; default branch remains `main`.
-- Recovered and inspected `THOUGHTFORM_COMPLETE_PROJECT_OUTPUTS (1).zip` and the separate approved final-asset package from the user's Library. The archive contains the approved wordmarks, Held Counter R1 emblem, YouTube banner, final thumbnail and motion proof-of-concept files.
-- Implemented `thoughtform-case-study.html` using the shared `case-study.css` framework and the approved nine-page narrative. It distinguishes THOUGHTFORM ownership (KOJOX) from JADA GREAT's creative-studio contribution, labels the motion clip as a silent proof of concept, and does not present proposed applications as completed work.
-- Added the project to both the homepage selected-work preview and the full Work page in `index.html`.
-- Added the approved horizontal ivory wordmark at `images/thoughtform/wordmark-horizontal-ivory.svg`. The artwork paths are preserved; only non-visual embedded provenance metadata was omitted for web delivery.
-- Added the case-study URL to `sitemap.xml`.
-- Commits on this feature branch:
-  - `53f99571d3759eb36de805f2036761942b063ad3` — initial THOUGHTFORM case-study page.
-  - `408d7e882e369f22b5fc2c2004f78f0c76b539ac` — homepage selected-work card.
-  - `010d35d1a2b02094169943f3103804b1b79bc514` — approved wordmark asset.
-  - `080980cefc6c05bcae8e0b920d0469332e7c9095` — use approved wordmark in case study.
-  - `ed9102477bcacee66912c9abaf7c516f04010326` — distinguish emblem explanation from final artwork.
-  - Further commits add the Work-page card, correct the return link, update the sitemap and this checkpoint.
-- Branch comparison against `main`: feature branch is 14 commits ahead and 0 behind; no merge performed.
-- Static repository checks passed: case-study page exists; shared stylesheet and approved wordmark paths resolve; all eight narrative section anchors are present; the project is linked from both homepage and Work page; sitemap entry is present and dated 2026-12-06.
-- Not yet verified: browser rendering, desktop/mobile visual QA, console/runtime errors, keyboard navigation, and live hosting preview.
-- Approved assets still to integrate: Held Counter R1 avatar, YouTube banner, final “Still Getting Ready?” thumbnail and Living Ink silent motion demonstration. They are available in the recovered archive but have not yet been added to the repository.
-- Exact next action: add the approved avatar, banner and final thumbnail under `images/thoughtform/`; place them in the emblem and application sections, then integrate the motion demonstration with an explicit “silent proof of concept” label. Afterward, run responsive, link, accessibility and visual checks, review the full diff, and show Joshua the result.
-- Do not merge or publish to `main` without Joshua's approval.
+- Current stage: THOUGHTFORM case-study implementation and asset integration.
+- Verified active branch: `feature/thoughtform-case-study`; default branch: `main`.
+- Inspected the current `index.html`, `case-study.css`, shared `case-study-framework.md`, existing Bincom/Novo Amor/Raebel case-study pages, and the current THOUGHTFORM page before making this round of edits.
+- Recovered and inspected `THOUGHTFORM_COMPLETE_PROJECT_OUTPUTS (1).zip`, `thoughtform_final_assets (1).zip`, `THOUGHTFORM_asset_inventory.csv`, the approved nine-page `THOUGHTFORM_complete_brand_identity_case_study.pdf`, the visual-sequence storyboard and the creative handover.
+- Confirmed the approved nine-page order: 01 Opening; 02 Starting Point; 03 Identity Idea; 04 Exploration & Refinement; 05 Emblem; 06 Visual Language; 07 Applications; 08 Motion Language; 09 Outcome & Credits.
+- Confirmed the approved files and their roles:
+  - Master wordmark: `outputs/thoughtform_final_assets/svg/thoughtform_wordmark_horizontal_ivory.svg` (FINAL / APPROVED).
+  - Compact avatar/emblem: `outputs/thoughtform_avatar_R1_ivory_on_black_800.svg` and `outputs/thoughtform_avatar_R1_black_on_ivory_800.svg` (FINAL / APPROVED; PNG equivalents also exist).
+  - YouTube banner: `outputs/youtube/thoughtform_youtube_banner_2560x1440.svg` / `.png` (DELIVERED; no formal sign-off recorded).
+  - Final thumbnail: `outputs/thumbnail/final/thoughtform_thumbnail_still_getting_ready_FINAL_1280x720.jpg` / `.png` (FINAL / APPROVED). The similarly named files in `thumbnail/final/superseded/` are NOT current.
+  - Living Ink demonstration: `outputs/thoughtform_living_ink_demo_720p.mp4` (DELIVERED proof of concept, 15 seconds, silent; not narration-synchronised).
+  - Additional motion proofs: `outputs/thoughtform_wordmark_animation.mp4` and `outputs/thoughtform_avatar_animation.mp4` (DELIVERED proofs of concept).
+  - The four `thumbnail/style_guide_demos/demo_*.png` files are demonstrations, not published episodes. The channel presentation is a crop/layout preview, not a separate brand asset.
+- Replaced the previously hand-reconstructed wordmark with the approved Two States master SVG at `images/thoughtform/wordmark-horizontal-ivory.svg`. The file was copied from the approved SVG export with non-visual embedded provenance metadata omitted; the drawn artwork paths were retained.
+- Updated `thoughtform-case-study.html` so the visible page numbering follows the approved nine-page sequence and the copy accurately describes the delivered silent Living Ink proof of concept and the banner's unconfirmed formal sign-off.
+- The case-study page imports `case-study.css`, uses the existing `cs-*` shared classes, includes responsive CSS, and is linked from the portfolio Work area in `index.html`. The page has a single current image reference (the approved wordmark), and its local paths resolve.
+- Static checks passed: the page and shared stylesheet exist; the Work portfolio contains the THOUGHTFORM link; internal section anchors resolve; the one current image path exists and has alt text; mobile breakpoint styles are present.
+- Remaining approved media files are present in the recovered source archive but are NOT yet in the GitHub repository: the two Held Counter R1 avatar SVGs/PNGs, YouTube banner SVG/PNG, final thumbnail JPG/PNG, and the three MP4 motion demonstrations listed above. Do not insert broken image/video paths or replace these with unrelated imagery. The next asset integration step is to add the correct exports to `images/thoughtform/` and then place them in pages 05–08.
+- Browser-level desktop/mobile rendering and console/runtime QA have not yet been completed. Chromium is installed in the execution container, but the GitHub connector only exposes text-file writes and base64 Git object creation; the current execution environment has no repository checkout/network access for loading the full site locally. Do not claim browser QA passed.
+- Feature branch comparison against `main`: 17 commits ahead, 0 behind at the last check; no merge performed.
+- Latest implementation commits in this session:
+  - `06c450cec1db3fdc297c7eb234ae5bede3dbde4b` — replace reconstructed wordmark with the approved export.
+  - `64f8d31ce0e77abd05b58eacc57fc7616b9047af` — align page numbering and approved project wording.
+- Exact next action: integrate the correct avatar, banner and final thumbnail exports (plus the Living Ink MP4 where repository upload is supported), then complete desktop/mobile, keyboard, navigation, link, image and console checks. Review the complete branch diff and show Joshua the result. Do not merge or publish to `main` without Joshua's approval.
