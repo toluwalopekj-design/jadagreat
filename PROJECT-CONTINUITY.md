@@ -75,6 +75,7 @@ The branch already contains substantial website work. Do not assume it is an emp
   - `080980cefc6c05bcae8e0b920d0469332e7c9095` — use approved wordmark in case study.
   - `ed9102477bcacee66912c9abaf7c516f04010326` — distinguish emblem explanation from final artwork.
   - Further commits add the Work-page card, correct the return link, update the sitemap and this checkpoint.
+- Branch comparison against `main`: feature branch is 14 commits ahead and 0 behind; no merge performed.
 - Static repository checks passed: case-study page exists; shared stylesheet and approved wordmark paths resolve; all eight narrative section anchors are present; the project is linked from both homepage and Work page; sitemap entry is present and dated 2026-12-06.
 - Not yet verified: browser rendering, desktop/mobile visual QA, console/runtime errors, keyboard navigation, and live hosting preview.
 - Approved assets still to integrate: Held Counter R1 avatar, YouTube banner, final “Still Getting Ready?” thumbnail and Living Ink silent motion demonstration. They are available in the recovered archive but have not yet been added to the repository.
