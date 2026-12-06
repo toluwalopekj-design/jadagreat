@@ -72,7 +72,7 @@ The branch already contains substantial website work. Do not assume it is an emp
   - YouTube banner: `outputs/youtube/thoughtform_youtube_banner_2560x1440.svg` / `.png` (DELIVERED; no formal sign-off recorded).
   - Final thumbnail: `outputs/thumbnail/final/thoughtform_thumbnail_still_getting_ready_FINAL_1280x720.jpg` / `.png` (FINAL / APPROVED). The similarly named files in `thumbnail/final/superseded/` are NOT current.
   - Living Ink demonstration: `outputs/thoughtform_living_ink_demo_720p.mp4` (DELIVERED proof of concept, 15 seconds, silent; not narration-synchronised).
-  - Additional motion proofs: `outputs/thoughtform_wordmark_animation.mp4` and `outputs/thoughtform_avatar_animation.mp4` (DELIVERED proofs of concept).
+  - Additional motion proofs: `outputs/thoughtform_wordmark_animation.mp4` (1920 × 1080, 12 seconds) and `outputs/thoughtform_avatar_animation.mp4` (1080 × 1080, 4.7 seconds), both DELIVERED proofs of concept. The avatar animation is 4.7 seconds, not 12 seconds.
   - The four `thumbnail/style_guide_demos/demo_*.png` files are demonstrations, not published episodes. The channel presentation is a crop/layout preview, not a separate brand asset.
 - Replaced the previously hand-reconstructed wordmark with the approved Two States master SVG at `images/thoughtform/wordmark-horizontal-ivory.svg`. The file was copied from the approved SVG export with non-visual embedded provenance metadata omitted; the drawn artwork paths were retained.
 - Updated `thoughtform-case-study.html` so the visible page numbering follows the approved nine-page sequence and the copy accurately describes the delivered silent Living Ink proof of concept and the banner's unconfirmed formal sign-off.
@@ -87,3 +87,18 @@ The branch already contains substantial website work. Do not assume it is an emp
   - `d684c653fc213429bb08ed067ad92b377ac174da` — use the approved wordmark in both portfolio cards and add keyboard activation.
   - `41ebe31cac77123e14be1405a340277e51463fef` — add skip navigation and visible keyboard focus.
 - Exact next action: integrate the correct avatar, banner and final thumbnail exports (plus the Living Ink MP4 where repository upload is supported), then complete desktop/mobile, keyboard, navigation, link, image and console checks. Review the complete branch diff and show Joshua the result. Do not merge or publish to `main` without Joshua's approval.
+
+### Asset verification update — 6 December 2026, 21:10 WAT
+
+- Recovered the original `THOUGHTFORM_COMPLETE_PROJECT_OUTPUTS (1).zip` from the Library and verified the seven selected exports exist in the archive:
+  - `outputs/thoughtform_avatar_R1_ivory_on_black_800.svg` (800 × 800)
+  - `outputs/thoughtform_avatar_R1_black_on_ivory_800.svg` (800 × 800)
+  - `outputs/youtube/thoughtform_youtube_banner_2560x1440.svg` (2560 × 1440)
+  - `outputs/thumbnail/final/thoughtform_thumbnail_still_getting_ready_FINAL_1280x720.jpg` (1280 × 720; current approved JPG, not the superseded copy)
+  - `outputs/thoughtform_living_ink_demo_720p.mp4` (1280 × 720, 15 seconds, silent)
+  - `outputs/thoughtform_wordmark_animation.mp4` (1920 × 1080, 12 seconds)
+  - `outputs/thoughtform_avatar_animation.mp4` (1080 × 1080, 4.7 seconds)
+- `ffprobe` successfully read all three MP4s. Corrected the avatar animation duration above; do not describe it as a 12-second loop.
+- These seven files remain absent from the GitHub feature branch. No asset references were added to the page because doing so before uploading the files would create broken media paths.
+- No source code or asset files were changed in this verification pass. Desktop/mobile browser tests were not run. The available GitHub connection can write text files and Git blobs, but this workflow has no direct binary-archive-to-repository upload path; the local execution container cannot resolve `github.com` for a checkout. Do not claim the asset integration or browser QA is complete.
+- Exact next action: use a Git-capable checkout or a supported binary upload route to add the seven verified files under `images/thoughtform/`, then update the emblem, banner, thumbnail and motion sections to use those real paths; run Playwright/Chromium at desktop and mobile viewport sizes, inspect console/network failures, and record the results here.
