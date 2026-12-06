@@ -62,6 +62,20 @@ The branch already contains substantial website work. Do not assume it is an emp
 ## Current checkpoint
 
 - Current stage: THOUGHTFORM case-study implementation.
-- Confirmed baseline: active feature branch contains the existing site, shared case-study CSS/framework and other case-study pages.
-- Not yet verified in this session: whether the latest local preview/build passes, whether all exported THOUGHTFORM assets are present in another project folder, and whether the THOUGHTFORM case-study page has been implemented.
-- Exact next action: inspect the existing case-study pages and the current portfolio section in `index.html`; compare them with the approved THOUGHTFORM page sequence and locate the exported THOUGHTFORM assets, then implement the page on this branch.
+- Verified active branch: `feature/thoughtform-case-study`; default branch remains `main`.
+- Recovered and inspected `THOUGHTFORM_COMPLETE_PROJECT_OUTPUTS (1).zip` and the separate approved final-asset package from the user's Library. The archive contains the approved wordmarks, Held Counter R1 emblem, YouTube banner, final thumbnail and motion proof-of-concept files.
+- Implemented `thoughtform-case-study.html` using the shared `case-study.css` framework and the approved nine-page narrative. It distinguishes THOUGHTFORM ownership (KOJOX) from JADA GREAT's creative-studio contribution, labels the motion clip as a silent proof of concept, and does not present proposed applications as completed work.
+- Added the project to both the homepage selected-work preview and the full Work page in `index.html`.
+- Added the approved horizontal ivory wordmark at `images/thoughtform/wordmark-horizontal-ivory.svg`. The artwork paths are preserved; only non-visual embedded provenance metadata was omitted for web delivery.
+- Added the case-study URL to `sitemap.xml`.
+- Commits on this feature branch:
+  - `53f99571d3759eb36de805f2036761942b063ad3` — initial THOUGHTFORM case-study page.
+  - `408d7e882e369f22b5fc2c2004f78f0c76b539ac` — homepage selected-work card.
+  - `010d35d1a2b02094169943f3103804b1b79bc514` — approved wordmark asset.
+  - `080980cefc6c05bcae8e0b920d0469332e7c9095` — use approved wordmark in case study.
+  - `ed9102477bcacee66912c9abaf7c516f04010326` — distinguish emblem explanation from final artwork.
+  - Further commits add the Work-page card, correct the return link, update the sitemap and this checkpoint.
+- Not yet verified: browser rendering, desktop/mobile visual QA, console/runtime errors, keyboard navigation, and live hosting preview.
+- Approved assets still to integrate: Held Counter R1 avatar, YouTube banner, final “Still Getting Ready?” thumbnail and Living Ink silent motion demonstration. They are available in the recovered archive but have not yet been added to the repository.
+- Exact next action: add the approved avatar, banner and final thumbnail under `images/thoughtform/`; place them in the emblem and application sections, then integrate the motion demonstration with an explicit “silent proof of concept” label. Afterward, run responsive, link, accessibility and visual checks, review the full diff, and show Joshua the result.
+- Do not merge or publish to `main` without Joshua's approval.
