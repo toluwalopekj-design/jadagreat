@@ -179,3 +179,16 @@ The branch already contains substantial website work. Do not assume it is an emp
 - Safe preview remains blocked. The existing GitHub Pages configuration serves the production custom domain jadagreat.com from main; switching its publishing source to the feature branch could replace the live site. Do not change the Pages source, CNAME, or merge to main to obtain a preview.
 - A Vercel integration was suggested as a possible separate preview route, but it is not confirmed connected. No deployment has been created.
 - Exact next action: once a separate preview route is available, deploy only feature/thoughtform-case-study to a preview URL that does not use jadagreat.com; then run real desktop and mobile browser tests across all four case studies, checking visual layout, image/video loading and playback, navigation, keyboard focus, console and network errors. Fix only verified QA defects, preserve THOUGHTFORM's approved design, and keep main untouched until Joshua explicitly approves a merge.
+
+
+### Cross-case-study navigation and WORKS corrections — 7 December 2026
+
+- Joshua confirmed the exact WORKS project order: THOUGHTFORM, RAEBEL, NOVO AMOR, BINCOM BANK. Restored this order in both the homepage work preview grid and the full Work editorial list.
+- Standardised all four case-study headers: WORK returns to index.html#work; PROJECT targets the opening hero section (#project); CREDITS targets the closing credits section (#credits). The THOUGHTFORM WORK link and back-to-selected-work link now return to the Work section rather than the homepage top.
+- Restored normal document scrolling on all four pages by removing the body-level .cs-page overflow:hidden rule that prevented scrolling.
+- Made PROJECT visible in the mobile navigation rather than hiding the second navigation item.
+- Replaced the text-and-dot JADA GREAT header treatment with the existing repository logo asset images/jadagreatlogo.png on all four case studies; added the existing favicon.png to each page's browser tab.
+- Updated shared case-study.css for the image logo and responsive navigation. Preserved each project's own colours, typography, imagery and art direction; no case-study redesign or THOUGHTFORM content changes.
+- Static source verification: index.html div tags are balanced; all four pages have normal page scrolling, the same WORK/PROJECT/CREDITS targets, logo image and favicon, and PROJECT remains visible on mobile. Existing favicon.png and images/jadagreatlogo.png were confirmed present in the repository.
+- Vercel automatically produced a READY preview deployment for feature/thoughtform-case-study at commit e02b948a66e8bab93315ff6153953e4a05d1e44b. Preview URL: https://jadagreat-preview-9jzkiw480-toluwalopekj-1888.vercel.app.
+- Browser-rendered desktop/mobile QA is still not verified. The preview URL was not accessible through the available browser retrieval path, likely due project preview access protection. Do not claim actual visual, media playback or console testing passed. Next step: open the preview in an authenticated browser or configure an explicitly approved safe preview access method, then test all four pages at desktop and mobile sizes.
