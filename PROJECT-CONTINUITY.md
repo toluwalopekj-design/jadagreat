@@ -161,3 +161,21 @@ The branch already contains substantial website work. Do not assume it is an emp
 - Current comparison against `main`: 31 commits ahead, 0 behind at the time of this check; no merge or production publishing performed.
 - Browser-rendered desktop/mobile review, keyboard interaction testing in a browser, media/network loading checks and console inspection remain outstanding. Static checks are not a substitute for browser QA.
 - Exact next action: establish a safe preview or local browser route for the feature branch, review all four case studies at desktop and mobile sizes, check navigation and image/media loading, inspect keyboard focus and console/network errors, then fix any verified issues and present the complete branch for Joshua's review. Keep `main` and the production Pages configuration untouched until explicit approval.
+
+
+### QA preparation update — 7 December 2026
+
+- Re-read this continuity document and inspected the live feature-branch versions of all four case-study pages, case-study.css and index.html before making any edits.
+- Reconfirmed the repository default branch is main; feature branch feature/thoughtform-case-study is 33 commits ahead and 0 behind after the small QA fix below. No merge or production deployment was performed.
+- Static source audit across all four case studies:
+  - THOUGHTFORM: 5 image elements, all with alt text; 3 video elements, all with native controls; local media references point into images/thoughtform/.
+  - Bincom Bank: 15 image elements, all with alt text.
+  - Novo Amor: 8 image elements, all with alt text.
+  - Raebel: 23 image elements, all with alt text.
+  - All four pages import case-study.css, include a mobile breakpoint, reduced-motion handling and a skip link; no duplicate IDs or broken in-page anchors were found.
+  - Homepage source still references all four case-study pages and retains favicon.png.
+- Found and fixed one source-level issue in THOUGHTFORM: a literal escaped newline (backslash-n) appeared between the opening body tag and the skip link. Replaced it with a real line break in commit dbab38ead2922076b3482656781778f1dfb8f300. This is a markup cleanup only; no visual or content redesign was made.
+- No browser-rendered QA has been performed. Desktop/mobile layout, actual image/video network loading, video playback, keyboard interaction, browser console and runtime errors remain unverified.
+- Safe preview remains blocked. The existing GitHub Pages configuration serves the production custom domain jadagreat.com from main; switching its publishing source to the feature branch could replace the live site. Do not change the Pages source, CNAME, or merge to main to obtain a preview.
+- A Vercel integration was suggested as a possible separate preview route, but it is not confirmed connected. No deployment has been created.
+- Exact next action: once a separate preview route is available, deploy only feature/thoughtform-case-study to a preview URL that does not use jadagreat.com; then run real desktop and mobile browser tests across all four case studies, checking visual layout, image/video loading and playback, navigation, keyboard focus, console and network errors. Fix only verified QA defects, preserve THOUGHTFORM's approved design, and keep main untouched until Joshua explicitly approves a merge.
