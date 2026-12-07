@@ -192,3 +192,12 @@ The branch already contains substantial website work. Do not assume it is an emp
 - Static source verification: index.html div tags are balanced; all four pages have normal page scrolling, the same WORK/PROJECT/CREDITS targets, logo image and favicon, and PROJECT remains visible on mobile. Existing favicon.png and images/jadagreatlogo.png were confirmed present in the repository.
 - Vercel automatically produced a READY preview deployment for feature/thoughtform-case-study at commit e02b948a66e8bab93315ff6153953e4a05d1e44b. Preview URL: https://jadagreat-preview-9jzkiw480-toluwalopekj-1888.vercel.app.
 - Browser-rendered desktop/mobile QA is still not verified. The preview URL was not accessible through the available browser retrieval path, likely due project preview access protection. Do not claim actual visual, media playback or console testing passed. Next step: open the preview in an authenticated browser or configure an explicitly approved safe preview access method, then test all four pages at desktop and mobile sizes.
+
+
+### Homepage WORK preview nesting fix — 7 December 2026
+
+- Joshua reported that the homepage WORK preview cards were visually overlapping. Inspection of the feature-branch `index.html` showed the THOUGHTFORM `.work-card` was missing its closing `</div>` before the RAEBEL card, nesting all subsequent project cards inside it.
+- Added the missing closing tag in commit `5840bb3e45b136ea271467b1f391e12897a3adc1` (message: Fix nested homepage work preview cards). The four cards now have separate sibling containers and retain the approved order: THOUGHTFORM, RAEBEL, NOVO AMOR, BINCOM BANK.
+- Vercel automatically created a preview deployment for this commit and confirmed its state as READY: https://jadagreat-preview-k82jllsgg-toluwalopekj-1888.vercel.app. Joshua opened the preview and confirmed the layout is much better. This is user visual confirmation of the reported homepage issue being resolved, not a full browser QA pass.
+- No case-study pages, production branch, or GitHub Pages settings were changed in this fix. `main` remains untouched.
+- Exact next action: perform the outstanding full desktop/mobile browser QA on the preview across the homepage and all four case studies. Check visual layout, responsive navigation, project order and links, image/video loading and playback, keyboard focus, and browser console/network errors. Fix only verified defects; then review the full feature-branch diff with Joshua. Do not merge or publish to `main` without explicit approval.
