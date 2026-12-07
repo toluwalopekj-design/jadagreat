@@ -138,3 +138,26 @@ The branch already contains substantial website work. Do not assume it is an emp
 - Exact next action: adapt `novo-amor-case-study.html` to the same shared framework while preserving its cinematic, restrained poster art direction and all existing project imagery. Then adapt `raebel-mini-skirt-case-study.html`, retaining its campaign strategy, chronology and project-specific wine/pink identity. Keep THOUGHTFORM unchanged and `main` untouched.
 
 - Link-check clarification: the static check initially looked for an HTML `href` attribute and returned false. A direct source inspection confirmed the three Bincom entry points in `index.html` use existing `onclick="window.location.href='bincom-bank-case-study.html'"` handlers in both portfolio layouts; these remain intact. No homepage link change was needed.
+
+
+### Remaining project adaptation update — 7 December 2026
+
+- Continued from the recorded checkpoint. THOUGHTFORM remained the approved reference and was not redesigned or edited.
+- Adapted `novo-amor-case-study.html` to the shared case-study framework in commit `415a6c4d315b438f420809a0235cdd6962a015a9`.
+  - Preserved all 8 original embedded project images and their alternative text.
+  - Retained the cinematic, restrained direction through a dark palette, cool blue accent, atmospheric imagery and Jost/DM Sans typography.
+  - Reorganised the story around the open design challenge, brief, visual concept, design language, presentation mockups and outcome/credits.
+  - Clarified that this was an independent design challenge entry; no commission, official affiliation, selection, endorsement or live tour deployment is claimed. Environmental and digital placements are labelled as concept mockups.
+- Adapted `raebel-mini-skirt-case-study.html` to the shared framework in commit `e3ea0d5b90a0962528f91fcb6c6fa942fda715c4`.
+  - Preserved all 23 original embedded project images and their alternative text.
+  - Retained the project's wine-red/pink identity and expressive serif/script typography.
+  - Reorganised the campaign story while preserving its positioning, visual identity, audience personas, campaign objectives, creative/distribution plan, phased rollout, budget and presentation outcome.
+  - Clearly labelled audience profiles, targets, rollout and budget as planning material, not proof of execution or actual expenditure. Preserved the original presentation's report that Group 2 received first place at Lagos Business School, while distinguishing that recognition from commercial campaign results.
+- Static source checks after both updates:
+  - Novo Amor: 8 images, all 8 with alt text; 5 content sections; shared stylesheet imported; skip link, visible focus and reduced-motion support present; no duplicate IDs or broken in-page anchors.
+  - Raebel: 23 images, all 23 with alt text; 8 content sections; shared stylesheet imported; skip link, visible focus and reduced-motion support present; no duplicate IDs or broken in-page anchors.
+  - Confirmed the homepage still references all four case-study pages (THOUGHTFORM, Bincom Bank, Novo Amor and Raebel). No homepage link edits were required.
+  - Re-fetched THOUGHTFORM and Bincom Bank and confirmed their file blob SHAs were unchanged during this phase. The homepage file was also not edited.
+- Current comparison against `main`: 31 commits ahead, 0 behind at the time of this check; no merge or production publishing performed.
+- Browser-rendered desktop/mobile review, keyboard interaction testing in a browser, media/network loading checks and console inspection remain outstanding. Static checks are not a substitute for browser QA.
+- Exact next action: establish a safe preview or local browser route for the feature branch, review all four case studies at desktop and mobile sizes, check navigation and image/media loading, inspect keyboard focus and console/network errors, then fix any verified issues and present the complete branch for Joshua's review. Keep `main` and the production Pages configuration untouched until explicit approval.
