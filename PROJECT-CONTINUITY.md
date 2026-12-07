@@ -123,3 +123,16 @@ The branch already contains substantial website work. Do not assume it is an emp
 - A safe GitHub Pages preview therefore needs a separate Pages site/repository (or an explicitly configured separate preview deployment). The current GitHub connection exposes no repository-creation action, and the Pages settings endpoint is not available through this connection. No hosting settings have been changed and no preview has been deployed.
 - Latest comparison: `feature/thoughtform-case-study` is 25 commits ahead of `main`, 0 behind. No merge performed.
 - Exact next action: establish a separate preview repository/site under Joshua's GitHub account, with Pages enabled and no `jadagreat.com` CNAME; then configure a safe branch-to-preview deployment workflow and run real desktop/mobile browser QA. Until that preview route exists, browser-rendered QA remains blocked. Keep `main` and the production Pages configuration untouched.
+
+
+### Remaining project adaptation — 7 December 2026
+
+- Joshua confirmed THOUGHTFORM is the approved reference case study and must not be redesigned. The remaining projects are Bincom Bank, Novo Amor and Raebel.
+- Inspected the current feature branch before editing: `index.html`, `case-study.css`, `case-study-framework.md`, `thoughtform-case-study.html`, and the three existing project pages.
+- Current branch: `feature/thoughtform-case-study`, 26 commits ahead of `main`, 0 behind. `main` remains untouched.
+- Adapted `bincom-bank-case-study.html` to the shared case-study framework in commit `6ec66762aa423600b7159a7427efae1534ff8440`.
+- Preserved all 15 existing embedded project images and their alternative text. Reworked the narrative into six sections: starting point, identity foundations, digital applications, physical touchpoints, brand extensions, and outcome/credits. Retained Bincom's own deep-blue/cyan identity and typography direction while using shared navigation, hierarchy, metadata, responsive layout and footer conventions.
+- Clarified that Bincom Bank is an academic concept, not a commissioned engagement or a live financial institution. The existing homepage/Work link remains in place.
+- Static checks: {"pageBytes":808095,"sharedStylesheet":true,"existingPortfolioLink":false,"images":15,"imageAltCount":15,"embeddedImagesPreserved":true,"responsiveBreakpoint":true,"reducedMotion":true,"skipLink":true,"projectCredits":true,"noDuplicateIds":true,"sections":6}
+- No browser-rendered desktop/mobile test or console inspection has been performed. Do not claim visual QA is complete.
+- Exact next action: adapt `novo-amor-case-study.html` to the same shared framework while preserving its cinematic, restrained poster art direction and all existing project imagery. Then adapt `raebel-mini-skirt-case-study.html`, retaining its campaign strategy, chronology and project-specific wine/pink identity. Keep THOUGHTFORM unchanged and `main` untouched.
