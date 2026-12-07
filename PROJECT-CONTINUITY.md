@@ -201,3 +201,16 @@ The branch already contains substantial website work. Do not assume it is an emp
 - Vercel automatically created a preview deployment for this commit and confirmed its state as READY: https://jadagreat-preview-k82jllsgg-toluwalopekj-1888.vercel.app. Joshua opened the preview and confirmed the layout is much better. This is user visual confirmation of the reported homepage issue being resolved, not a full browser QA pass.
 - No case-study pages, production branch, or GitHub Pages settings were changed in this fix. `main` remains untouched.
 - Exact next action: perform the outstanding full desktop/mobile browser QA on the preview across the homepage and all four case studies. Check visual layout, responsive navigation, project order and links, image/video loading and playback, keyboard focus, and browser console/network errors. Fix only verified defects; then review the full feature-branch diff with Joshua. Do not merge or publish to `main` without explicit approval.
+
+
+### WORKS page, project numbering and mobile navigation corrections — 7 December 2026
+
+- Joshua reported that the Partner Success/review section and the `07 / Start` call-to-action were appearing after the project list on the WORKS page. Source inspection found the homepage wrapper closed immediately after the View All Work button, leaving Partner Success and the homepage CTA outside the `page-home` view. Moved the closing boundary so both sections remain within the homepage; they no longer appear in the separate `page-work` view.
+- Increased the space after the homepage View All Work button by adding an 88px lower margin before the Partner Success section.
+- Corrected the full WORKS editorial sequence to match Joshua's approved order and numbering: `01 THOUGHTFORM`, `02 RAEBEL`, `03 NOVO AMOR`, `04 BINCOM BANK`.
+- Corrected the top-right project identifiers on all four case studies to the same sequence: `01 / THOUGHTFORM`, `02 / RAEBEL`, `03 / NOVO AMOR`, `04 / BINCOM BANK`.
+- Fixed mobile case-study navigation: removed the shared CSS rule that hid the second navigation link (PROJECT) at mobile widths. All four pages retain WORK, PROJECT and CREDITS links.
+- Additional accessibility correction: added keyboard focus and Enter/Space activation to all remaining homepage preview cards and full WORKS editorial cards; all four in each location are now keyboard accessible.
+- Removed a duplicate `<base target="_blank">` declaration from `index.html`.
+- Static checks passed: homepage and WORKS page div structure is balanced; Partner Success and `07 / Start` are contained by homepage only; WORKS page excludes both; project order and numbering are 01–04; all eight portfolio cards expose keyboard role/focus/activation; each case study has three navigation links including PROJECT; the mobile CSS no longer hides PROJECT.
+- Browser-rendered visual QA has not yet been performed. Do not claim the new spacing or mobile navigation has been visually verified in a browser. Preview deployment and user review are the next step. Keep `main` and production GitHub Pages untouched.
