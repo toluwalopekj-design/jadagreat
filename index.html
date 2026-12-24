@@ -1568,127 +1568,60 @@ nav{
 
   <div class="ed-num">07 / Start a Strategic Conversation</div>
   <div class="ed-mega" style="font-size:clamp(30px,5.5vw,60px);margin-bottom:24px;">Tell us where<br>the <span>gap</span> is.</div>
-  <div class="body-text" style="margin-bottom:48px;max-width:560px;">Help us understand where your business is, where you're trying to go, and where the gap currently exists. The more detail you share, the better we can diagnose the right intervention. We'll be in touch within <em>48 hours.</em></div>
+  <div class="body-text" style="margin-bottom:48px;max-width:560px;">Tell us what you need help with, or simply tell us what you're trying to achieve. We'll take the time to understand your business, identify what is getting in the way, and recommend a sensible next step. We'll be in touch within <em>48 hours.</em></div>
 
   <div id="brief-intro" class="teal-box" style="margin-bottom:48px;">
-    <p class="body-muted"><strong style="color:var(--off-white);">All information is kept strictly confidential.</strong> We begin every engagement with diagnosis, not deliverables. Once we understand your situation, we'll scope the right intervention and discuss terms.</p>
+    <p class="body-muted"><strong style="color:var(--off-white);">Your information is treated confidentially.</strong> You do not need to know exactly which service you need or have a full brief ready. We begin by understanding what is happening in your business, then help identify the right creative or strategic response.</p>
   </div>
 
-  <form id="brief-form" name="client-brief" action="https://formspree.io/f/xgoqprrl" method="POST">
-    <input type="hidden" name="_subject" value="New Client Brief — JADA GREAT">
+  <form id="brief-form" name="client-enquiry" action="https://formspree.io/f/xgoqprrl" method="POST">
+    <input type="hidden" name="_subject" value="New Enquiry — JADA GREAT">
 
     <div class="section">
-      <div class="sec-label">01 — Where Are You Now?</div>
+      <div class="sec-label">01 — A Little About You</div>
       <div class="two-col">
-        <div class="field"><label>Full Name *</label><input type="text" name="full_name" placeholder="Your full name" required></div>
-        <div class="field"><label>Brand / Business Name *</label><input type="text" name="brand_name" placeholder="Your brand name" required></div>
-        <div class="field"><label>Email Address *</label><input type="email" name="email" placeholder="your@email.com" required></div>
-        <div class="field"><label>Phone / WhatsApp *</label><input type="tel" name="phone" placeholder="+234 000 000 0000" required></div>
-        <div class="field"><label>Website <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><input type="text" name="website" placeholder="https://yourwebsite.com"></div>
-        <div class="field"><label>Social Handle(s) <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><input type="text" name="social" placeholder="@yourhandle"></div>
-      </div>
-      <div class="field"><label>What does your business do? *</label><textarea name="biz_desc" rows="3" placeholder="Describe your business in your own words..." required></textarea></div>
-    </div>
-
-    <div class="section">
-      <div class="sec-label">02 — What's Changed?</div>
-      <div class="field"><label>What has changed in your business recently? *</label><textarea name="what_changed" rows="3" placeholder="Have you grown, entered a new market, launched a new product, or shifted your audience? What triggered this moment?" required></textarea></div>
-      <div class="field"><label>What isn't working about how you currently present or communicate? *</label><textarea name="whats_not_working" rows="3" placeholder="Be honest. What feels off, outdated, unclear, or inconsistent?" required></textarea></div>
-      <div class="field"><label>How is this affecting your business? *</label><textarea name="consequence" rows="3" placeholder="What opportunities, trust, or positioning might you be losing because of this gap?" required></textarea></div>
-    </div>
-
-    <div class="section">
-      <div class="sec-label">03 — Where Are You Going?</div>
-      <div class="field"><label>What are you trying to achieve? *</label><textarea name="goal" rows="3" placeholder="What should change after we work together? Be specific about the outcome you want." required></textarea></div>
-      <div class="field"><label>Who are you trying to reach? *</label><textarea name="audience" rows="2" placeholder="Age, gender, location, income level, lifestyle, mindset..." required></textarea></div>
-      <div class="two-col">
-        <div class="field"><label>Industry / Niche *</label><input type="text" name="industry" placeholder="e.g. Fashion, Fintech, Food & Beverage" required></div>
-        <div class="field"><label>Key Competitors <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><input type="text" name="competitors" placeholder="Brand A, Brand B, Brand C"></div>
-      </div>
-      <div class="field"><label>What would you like to be different? <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><textarea name="desired_improvement" rows="2" placeholder="Describe the ideal outcome — how should people feel, think, or act differently after encountering your brand?"></textarea></div>
-    </div>
-
-    <div class="section">
-      <div class="sec-label">04 — What Kind of Help Do You Think You Need?</div>
-      <div class="field">
-        <label>Possible Services <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Select any that feel relevant — we'll refine this together)</span></label>
-        <div class="check-group">
-          <div class="check-item"><input type="checkbox" id="s1" name="services" value="Brand Identity / Visual System"><label for="s1">Brand Identity / Visual System</label></div>
-          <div class="check-item"><input type="checkbox" id="s2" name="services" value="Brand Messaging / Communication"><label for="s2">Brand Messaging / Communication</label></div>
-          <div class="check-item"><input type="checkbox" id="s3" name="services" value="Creative Direction"><label for="s3">Creative Direction</label></div>
-          <div class="check-item"><input type="checkbox" id="s4" name="services" value="Website / Digital Experience"><label for="s4">Website / Digital Experience</label></div>
-          <div class="check-item"><input type="checkbox" id="s5" name="services" value="Repositioning / Evolution"><label for="s5">Repositioning / Evolution</label></div>
-          <div class="check-item"><input type="checkbox" id="s6" name="services" value="Brand Audit / Strategy"><label for="s6">Brand Audit / Strategy</label></div>
-          <div class="check-item"><input type="checkbox" id="s7" name="services" value="Monthly Retainer"><label for="s7">Monthly Retainer</label></div>
-          <div class="check-item"><input type="checkbox" id="s8" name="services" value="Not sure — need guidance"><label for="s8">Not sure — need guidance</label></div>
-        </div>
+        <div class="field"><label for="enquiry-name">Your Name *</label><input id="enquiry-name" type="text" name="full_name" placeholder="Your full name" autocomplete="name" required></div>
+        <div class="field"><label for="enquiry-email">Email Address *</label><input id="enquiry-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required></div>
+        <div class="field"><label for="enquiry-business">Business / Brand Name</label><input id="enquiry-business" type="text" name="brand_name" placeholder="Your business or organisation" autocomplete="organization"></div>
+        <div class="field"><label for="enquiry-phone">Phone / WhatsApp <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><input id="enquiry-phone" type="tel" name="phone" placeholder="+234 000 000 0000" autocomplete="tel"></div>
       </div>
       <div class="two-col">
-        <div class="field"><label>Preferred Start Date</label><input type="date" name="start_date"></div>
-        <div class="field"><label>Desired Deadline</label><input type="date" name="deadline"></div>
+        <div class="field"><label for="enquiry-website">Website <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><input id="enquiry-website" type="url" name="website" placeholder="https://yourwebsite.com"></div>
+        <div class="field"><label for="enquiry-social">Social Media Handle <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><input id="enquiry-social" type="text" name="social" placeholder="@yourbusiness"></div>
       </div>
-      <div class="field"><label>Existing Brand? <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><textarea name="existing" rows="2" placeholder="What do you want to keep, change, or improve?"></textarea></div>
     </div>
 
     <div class="section">
-      <div class="sec-label">05 — Brand Personality & References</div>
+      <div class="sec-label">02 — What Do You Need Help With?</div>
+      <p class="body-muted" style="margin-bottom:18px;">Choose any that sound relevant. You don't need to have everything figured out — we'll help you work out the right next step.</p>
       <div class="field">
-        <label>How should your brand feel?</label>
-        <div class="check-group">
-          <div class="check-item"><input type="checkbox" id="f1" name="feel" value="Bold & Powerful"><label for="f1">Bold &amp; Powerful</label></div>
-          <div class="check-item"><input type="checkbox" id="f2" name="feel" value="Minimal & Clean"><label for="f2">Minimal &amp; Clean</label></div>
-          <div class="check-item"><input type="checkbox" id="f3" name="feel" value="Playful & Fun"><label for="f3">Playful &amp; Fun</label></div>
-          <div class="check-item"><input type="checkbox" id="f4" name="feel" value="Luxurious & Premium"><label for="f4">Luxurious &amp; Premium</label></div>
-          <div class="check-item"><input type="checkbox" id="f5" name="feel" value="Professional & Corporate"><label for="f5">Professional &amp; Corporate</label></div>
-          <div class="check-item"><input type="checkbox" id="f6" name="feel" value="Edgy & Modern"><label for="f6">Edgy &amp; Modern</label></div>
-          <div class="check-item"><input type="checkbox" id="f7" name="feel" value="Classic & Timeless"><label for="f7">Classic &amp; Timeless</label></div>
-          <div class="check-item"><input type="checkbox" id="f8" name="feel" value="Tech-Forward"><label for="f8">Tech-Forward</label></div>
+        <div class="check-group" role="group" aria-label="Services you may need">
+          <div class="check-item"><input type="checkbox" id="service-logo" name="services" value="Logo Design"><label for="service-logo">Logo Design</label></div>
+          <div class="check-item"><input type="checkbox" id="service-identity" name="services" value="Brand Identity"><label for="service-identity">Brand Identity</label></div>
+          <div class="check-item"><input type="checkbox" id="service-website" name="services" value="Website Design / Development"><label for="service-website">Website Design / Development</label></div>
+          <div class="check-item"><input type="checkbox" id="service-graphics" name="services" value="Graphic Design / Marketing Materials"><label for="service-graphics">Graphic Design / Marketing Materials</label></div>
+          <div class="check-item"><input type="checkbox" id="service-profile" name="services" value="Company Profile / Presentation"><label for="service-profile">Company Profile / Presentation</label></div>
+          <div class="check-item"><input type="checkbox" id="service-social" name="services" value="Social Media Design / Content"><label for="service-social">Social Media Design / Content</label></div>
+          <div class="check-item"><input type="checkbox" id="service-strategy" name="services" value="Brand Strategy / Positioning"><label for="service-strategy">Brand Strategy / Positioning</label></div>
+          <div class="check-item"><input type="checkbox" id="service-direction" name="services" value="Creative Direction / Campaigns"><label for="service-direction">Creative Direction / Campaigns</label></div>
+          <div class="check-item"><input type="checkbox" id="service-unsure" name="services" value="Not sure yet — would like guidance"><label for="service-unsure">I'm not entirely sure yet</label></div>
         </div>
       </div>
-      <div class="field"><label>Colours to avoid? <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><input type="text" name="avoid_colours" placeholder="e.g. Red — associated with a competitor"></div>
-      <div class="field"><label>Brands you admire visually (and why) <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><textarea name="admired" rows="2" placeholder="e.g. Apple — clean and minimal. Nike — bold and powerful."></textarea></div>
-      <div class="field"><label>Reference images / links <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><textarea name="references" rows="2" placeholder="Share any links, Pinterest boards, or mood board ideas..."></textarea></div>
     </div>
 
     <div class="section">
-      <div class="sec-label">06 — Budget & Expectations</div>
+      <div class="sec-label">03 — Tell Us a Little More</div>
       <div class="field">
-        <label>Estimated Budget *</label>
-        <div class="check-group">
-          <div class="check-item"><input type="radio" id="b1" name="budget" value="$150–$750" required><label for="b1">$150–$750</label></div>
-          <div class="check-item"><input type="radio" id="b2" name="budget" value="$750–$1,500"><label for="b2">$750–$1,500</label></div>
-          <div class="check-item"><input type="radio" id="b3" name="budget" value="$1,500–$2,500"><label for="b3">$1,500–$2,500</label></div>
-          <div class="check-item"><input type="radio" id="b4" name="budget" value="Above $2,500"><label for="b4">Above $2,500</label></div>
-          <div class="check-item"><input type="radio" id="b5" name="budget" value="Open to discussion"><label for="b5">Open to discussion</label></div>
-        </div>
+        <label for="enquiry-context">What are you working on, and what would you like to improve? <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label>
+        <textarea id="enquiry-context" name="project_context" rows="5" placeholder="A few lines are enough. Tell us about your business, what prompted you to reach out, or what you hope the work will help you achieve."></textarea>
       </div>
-      <div class="field">
-        <label>Urgency Level</label>
-        <div class="scale-group">
-          <div class="scale-item"><input type="radio" id="u1" name="urgency" value="1"><label for="u1"><span class="scale-num">1</span><span class="scale-lbl">No Rush</span></label></div>
-          <div class="scale-item"><input type="radio" id="u2" name="urgency" value="2"><label for="u2"><span class="scale-num">2</span><span class="scale-lbl">Flexible</span></label></div>
-          <div class="scale-item"><input type="radio" id="u3" name="urgency" value="3"><label for="u3"><span class="scale-num">3</span><span class="scale-lbl">Moderate</span></label></div>
-          <div class="scale-item"><input type="radio" id="u4" name="urgency" value="4"><label for="u4"><span class="scale-num">4</span><span class="scale-lbl">Urgent</span></label></div>
-          <div class="scale-item"><input type="radio" id="u5" name="urgency" value="5"><label for="u5"><span class="scale-num">5</span><span class="scale-lbl">ASAP</span></label></div>
-        </div>
-      </div>
-      <div class="field">
-        <label>Preferred Communication</label>
-        <div class="check-group">
-          <div class="check-item"><input type="checkbox" id="cm1" name="comms" value="WhatsApp"><label for="cm1">WhatsApp</label></div>
-          <div class="check-item"><input type="checkbox" id="cm2" name="comms" value="Email"><label for="cm2">Email</label></div>
-          <div class="check-item"><input type="checkbox" id="cm3" name="comms" value="Phone Calls"><label for="cm3">Phone Calls</label></div>
-          <div class="check-item"><input type="checkbox" id="cm4" name="comms" value="Video Calls"><label for="cm4">Video Calls</label></div>
-        </div>
-      </div>
-      <div class="field"><label>Anything else we should know? <span style="color:var(--muted);font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.05em;text-transform:none;">(Optional)</span></label><textarea name="extra" rows="3" placeholder="Any other details, concerns, or context..."></textarea></div>
     </div>
 
-    <div style="text-align:center;padding:16px 0 48px;">
-      <button type="submit" class="btn" id="submit-btn">Start the Conversation</button>
+    <div style="text-align:center;padding:16px 0 24px;">
+      <button type="submit" class="btn" id="submit-btn">Send Enquiry</button>
+      <p class="body-muted" style="margin-top:18px;">No budget details or lengthy brief required. We'll review your message and get back to you within 48 hours.</p>
     </div>
   </form>
-
   <div id="success-msg">
     <div class="s-icon">✦</div>
     <div class="s-title">Brief Received!</div>
