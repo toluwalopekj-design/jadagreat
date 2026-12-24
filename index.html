@@ -1684,7 +1684,17 @@ nav{
   }
 
   function loadAnalytics() {
-    if (analyticsLoaded) return;
+    if (analyticsLoaded) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('consent', 'update', {
+          analytics_storage: 'granted',
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied'
+        });
+      }
+      return;
+    }
     analyticsLoaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function(){window.dataLayer.push(arguments);};
@@ -1777,7 +1787,8 @@ nav{
 
   document.addEventListener('DOMContentLoaded', function() {
     const choice = readChoice();
-    if (choice === 'accepted') loadAnalytics();
+    if (window.location.hash === '#cookie-settings') showBanner();
+    else if (choice === 'accepted') loadAnalytics();
     else if (!choice) showBanner();
   });
 })();
