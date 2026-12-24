@@ -6,6 +6,14 @@
 <title>JADA GREAT — Strategic Creative Agency</title>
   <meta name="google-site-verification" content="Vq4XyBWxoA4H8AiYVgs4UMj_PhcaaEOZ1Ha0Wn2v_SM" />
   <meta name="description" content="JADA GREAT is a strategic creative agency that helps businesses close the gap between what they've built and what the world sees. Brand identity, creative direction, and communication strategy.">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N0CRPTHMH6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-N0CRPTHMH6');
+</script>
   <link rel="icon" type="image/png" href="favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono&display=swap" rel="stylesheet">
 <style>
@@ -1717,6 +1725,9 @@ if (form) {
         document.getElementById('contact-section-heading').style.display = 'none';
         document.getElementById('contact-section-intro').style.display = 'none';
         successMsg.style.display = 'block';
+        if (typeof gtag === 'function') {
+          gtag('event', 'generate_lead', {method: 'contact_form'});
+        }
         window.scrollTo({top:0, behavior:'smooth'});
       } else {
         submitBtn.textContent = 'Error — Try Again';
